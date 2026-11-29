@@ -1,0 +1,12 @@
+# Cloudflare Pages deployment via wrangler.
+# pages_build_output_dir tells `wrangler deploy` to deploy this as a Pages project
+# using the static export in out/ rather than a Worker.
+name = "rdk-website"
+pages_build_output_dir = "out"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+LEADS_TO = "contact@rdkeg.com"
+# RESEND_API_KEY, SHEET_WEBHOOK_URL, SHEET_SECRET, EMAIL_FROM, SITE_URL:
+# set these as encrypted secrets in the Pages dashboard (Settings → Environment variables)
