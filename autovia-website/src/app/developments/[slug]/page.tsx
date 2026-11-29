@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: dev.name,
     description: dev.summary,
-    openGraph: { title: `${dev.name} | ${company.fullName}`, description: dev.summary }, // image: opengraph-image.jpg in this folder
+    openGraph: { title: `${dev.name} | ${company.fullName}`, description: dev.summary, images: ["/images/developments-og.jpg"] },
   };
 }
 
